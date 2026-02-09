@@ -1,0 +1,507 @@
+{
+  "surgery_info": {
+    "name": "St Clements Surgery",
+    "address": "To be provided by surgery",
+    "phone": "020 8554 1371",
+    "email": "nelondonicb.stclementssurgery@nhs.net",
+    "website": "To be provided",
+    "catchment_area": "To be confirmed with surgery",
+    "appointment_phone_line_opens": "8:00 AM",
+    "note": "Call at 8am for same-day appointments - most appointments are booked by 10-11am"
+  },
+  "opening_hours": {
+    "phone_lines_for_appointments": {
+      "description": "Phone lines open at 8:00 AM for booking same-day appointments",
+      "time": "8:00 AM daily",
+      "note": "Most same-day appointments are booked between 8:00 AM - 11:00 AM"
+    },
+    "general_opening_hours": {
+      "monday": "9:00 AM - 6:30 PM",
+      "tuesday": "9:00 AM - 6:30 PM",
+      "wednesday": "9:00 AM - 6:30 PM",
+      "thursday": "Clinic: 9:00 AM - 12:30 PM | Admin: 9:00 AM - 6:30 PM",
+      "thursday_note": "Clinical services finish at 12:30 PM on Thursdays. Administrative work continues until 6:30 PM.",
+      "friday": "9:00 AM - 6:30 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "bank_holidays": "Closed",
+    "out_of_hours": "For urgent medical help when the surgery is closed, call NHS 111. For life-threatening emergencies, call 999."
+  },
+  "appointments": {
+    "how_to_book": {
+      "same_day_urgent": {
+        "method": "Phone only",
+        "phone": "020 8554 1371",
+        "time": "Call at 8:00 AM sharp",
+        "important": "Most same-day appointments are fully booked by 10:00-11:00 AM, so call early!",
+        "description": "For urgent medical issues that need to be seen on the same day"
+      },
+      "advance_booking": {
+        "description": "For non-urgent issues",
+        "advance_period": "Up to 2 weeks in advance",
+        "methods": [
+          "Phone: Call 020 8554 1371 anytime during opening hours",
+          "NHS App: Book directly through the NHS App",
+          "In Person: Visit reception during opening hours"
+        ],
+        "note": "You can book advance appointments throughout the day, not just at 8am"
+      }
+    },
+    "appointment_types": {
+      "gp_consultation": {
+        "name": "GP Consultation",
+        "description": "Appointments with a General Practitioner",
+        "types": ["Face-to-face", "Telephone", "Video (if available)"],
+        "duration": "Typically 10-15 minutes"
+      },
+      "nurse_appointment": {
+        "name": "Nurse Appointment",
+        "description": "For blood tests, vaccinations, wound care, chronic disease monitoring, and health checks",
+        "booking": "Can be booked in advance via phone or NHS App"
+      },
+      "pharmacist_consultation": {
+        "name": "Pharmacist Consultation",
+        "description": "Medication reviews, prescription queries, and minor ailment advice",
+        "booking": "Book via phone or NHS App"
+      },
+      "physiotherapist_consultation": {
+        "name": "Physiotherapist Consultation",
+        "description": "Assessment and treatment for musculoskeletal problems",
+        "booking": "Usually requires GP referral first"
+      },
+      "podiatry_consultation": {
+        "name": "Podiatry Consultation",
+        "description": "Foot care and treatment",
+        "booking": "Usually requires GP referral first"
+      }
+    },
+    "cancellation_policy": {
+      "notice_required": "At least 24 hours (1 day) in advance",
+      "how_to_cancel": "Call the surgery on 020 8554 1371",
+      "dna_policy": {
+        "what_is_dna": "DNA = Did Not Attend (missing your appointment without cancelling)",
+        "consequences": "2 DNAs (missed appointments) will result in being removed from the surgery patient list",
+        "importance": "Wasting appointments is taken very seriously as it prevents other patients from being seen"
+      },
+      "important_message": "Please cancel appointments you cannot attend - this frees up slots for other patients who need them urgently"
+    }
+  },
+  "prescriptions": {
+    "repeat_prescriptions": {
+      "description": "For regular medications you take continuously",
+      "how_to_order": {
+        "method_1_email": {
+          "title": "Email Request (Recommended)",
+          "email": "nelondonicb.stclementssurgery@nhs.net",
+          "instructions": [
+            "Subject line MUST include: Your full name and Date of Birth (DD/MM/YYYY)",
+            "In the email body, list all medications with:",
+            "  - Medication name",
+            "  - Dosage (e.g., 10mg)",
+            "  - Quantity required (e.g., 28 tablets)"
+          ],
+          "example_subject": "John Smith - 15/03/1980 - Repeat Prescription Request",
+          "example_body": "Dear Surgery,\n\nPlease can I request the following repeat prescriptions:\n\n1. Amlodipine 5mg - 28 tablets\n2. Simvastatin 20mg - 28 tablets\n\nThank you"
+        },
+        "method_2_nhs_app": {
+          "title": "NHS App",
+          "instructions": [
+            "Open the NHS App",
+            "Go to 'Prescriptions'",
+            "Select the medications you need",
+            "Submit your request"
+          ],
+          "note": "This is the quickest digital method"
+        },
+        "method_3_written": {
+          "title": "Written Request",
+          "instructions": [
+            "Write down all medication names, dosages, and quantities on paper",
+            "Include your full name and Date of Birth on the paper",
+            "Drop it off at surgery reception"
+          ]
+        },
+        "method_4_pharmacy": {
+          "title": "Via Your Pharmacy",
+          "instructions": [
+            "Contact your registered/nominated pharmacy",
+            "Ask them to email the surgery with your prescription request",
+            "The pharmacy will send the request on your behalf"
+          ]
+        }
+      },
+      "processing_time": "48 hours (2 working days) - please allow this time before collection",
+      "collection": "Collect from your nominated pharmacy or surgery reception after 48 hours",
+      "tips": [
+        "Order before you run out of medication",
+        "Check you have repeats left on your prescription",
+        "Annual medication review may be required for some repeat prescriptions"
+      ]
+    },
+    "new_prescriptions": {
+      "description": "For new medications or changes to existing medications",
+      "process": "Requires a GP consultation first",
+      "how_to_request": "Book a GP appointment to discuss your medication needs"
+    },
+    "prescription_charges": {
+      "current_charge": "£9.90 per item (2025)",
+      "exemptions": [
+        "Under 16 or over 60 years old",
+        "Pregnant or gave birth in the last 12 months",
+        "Have a medical exemption certificate",
+        "Have a prescription prepayment certificate (PPC)",
+        "Receiving certain benefits (Income Support, JSA, ESA, UC, PC)"
+      ],
+      "prepayment_certificate": {
+        "description": "Saves money if you need 4+ prescription items in 3 months",
+        "cost_3_months": "£32.05",
+        "cost_12_months": "£114.50",
+        "how_to_get": "Apply online at www.nhsbsa.nhs.uk/ppc or ask at pharmacy"
+      }
+    }
+  },
+  "services": {
+    "gp_consultations": {
+      "name": "GP Consultations",
+      "description": "General medical consultations for diagnosis, treatment, and health advice",
+      "types": ["Face-to-face", "Telephone", "Video (where available)"],
+      "booking": "Phone: 020 8554 1371 or NHS App",
+      "cost": "Free on NHS"
+    },
+    "nurse_appointments": {
+      "name": "Nurse Appointments",
+      "services": [
+        "Blood tests",
+        "Blood pressure monitoring",
+        "Wound care and dressings",
+        "Vaccinations and immunisations",
+        "Chronic disease monitoring (diabetes, asthma, COPD)",
+        "Contraceptive services",
+        "Cervical screening",
+        "NHS Health Checks"
+      ],
+      "booking": "Phone: 020 8554 1371 or NHS App",
+      "cost": "Free on NHS"
+    },
+    "pharmacist_consultations": {
+      "name": "Pharmacist Consultations",
+      "description": "Medication reviews, prescription advice, and minor ailment consultations",
+      "services": [
+        "Medication reviews",
+        "Managing multiple medications",
+        "Prescription queries",
+        "Minor ailment advice"
+      ],
+      "booking": "Phone: 020 8554 1371 or NHS App",
+      "cost": "Free on NHS"
+    },
+    "physiotherapist_consultations": {
+      "name": "Physiotherapist Consultations",
+      "description": "Assessment and treatment for musculoskeletal problems, injuries, and mobility issues",
+      "services": [
+        "Back and neck pain",
+        "Sports injuries",
+        "Joint problems",
+        "Post-operative rehabilitation"
+      ],
+      "booking": "Usually requires GP referral - discuss with your GP first",
+      "cost": "Free on NHS"
+    },
+    "podiatry_consultations": {
+      "name": "Podiatry (Chiropody) Consultations",
+      "description": "Assessment and treatment of foot and ankle problems",
+      "services": [
+        "Foot pain and problems",
+        "Nail conditions",
+        "Diabetic foot care",
+        "Foot health assessment"
+      ],
+      "booking": "Usually requires GP referral - discuss with your GP first",
+      "cost": "Free on NHS"
+    },
+    "minor_surgery": {
+      "name": "Minor Surgery Procedures",
+      "description": "Small surgical procedures performed at the surgery",
+      "procedures": [
+        "Cyst removal",
+        "Skin tag removal",
+        "Ingrown toenail treatment",
+        "Small skin lesion removal"
+      ],
+      "important_cost_information": {
+        "minimum_charge": "£100 minimum charge applies to minor surgery procedures",
+        "note": "Some procedures may cost more depending on complexity",
+        "reason": "Minor surgery procedures are not always fully covered by NHS and may incur private charges"
+      },
+      "booking": "Discuss with your GP first - GP will assess and refer if appropriate",
+      "process": [
+        "Book GP appointment to discuss your concern",
+        "GP will assess if minor surgery is needed",
+        "If appropriate, GP will arrange the procedure",
+        "You'll be informed of costs before procedure"
+      ]
+    },
+    "vaccinations": {
+      "routine_nhs_vaccinations": {
+        "description": "Standard NHS vaccinations provided free of charge",
+        "types": [
+          "Childhood vaccinations",
+          "Flu jabs (over 65s and eligible groups)",
+          "COVID-19 vaccinations",
+          "Shingles vaccine (eligible patients)",
+          "Pneumonia vaccine (eligible patients)"
+        ],
+        "booking": "Phone: 020 8554 1371",
+        "cost": "Free on NHS for eligible patients"
+      },
+      "travel_vaccinations": {
+        "name": "Travel Vaccinations and Health Advice",
+        "description": "Vaccinations and health advice for overseas travel",
+        "important": "Different vaccinations are required depending on your destination and duration of travel",
+        "how_to_find_out": "Call reception on 020 8554 1371 to discuss your travel plans",
+        "booking_advice": "Book at least 6-8 weeks before travel date if possible - some vaccines require multiple doses over several weeks",
+        "process": [
+          "Call reception with details of your travel destination and dates",
+          "Reception will advise which vaccinations are needed",
+          "Book a travel health appointment",
+          "Receive vaccinations and travel health advice"
+        ],
+        "cost_information": {
+          "nhs_funded": [
+            "Polio",
+            "Tetanus",
+            "Diphtheria",
+            "Typhoid",
+            "Hepatitis A (in some cases)"
+          ],
+          "private_charges_may_apply": [
+            "Yellow fever",
+            "Rabies",
+            "Japanese encephalitis",
+            "Tick-borne encephalitis",
+            "Meningitis ACWY",
+            "Other destination-specific vaccines"
+          ],
+          "note": "Cost varies by vaccine - reception will inform you of charges when booking"
+        }
+      }
+    }
+  },
+  "new_patient_registration": {
+    "eligibility": {
+      "criteria": "Anyone living within our catchment area",
+      "catchment_area": "Please contact the surgery to confirm if your postcode is in our catchment area",
+      "temporary_registration": "Available for visitors staying temporarily (more than 24 hours, less than 3 months)"
+    },
+    "required_documents": {
+      "proof_of_id": {
+        "required": "1 proof of ID",
+        "acceptable_documents": [
+          "Passport",
+          "Driving license",
+          "Birth certificate",
+          "National ID card"
+        ],
+        "note": "Any official photo ID is acceptable"
+      },
+      "proof_of_address": {
+        "required": "2 proofs of address",
+        "acceptable_documents": [
+          "Council tax bill",
+          "Rental agreement or tenancy agreement",
+          "Utility bills (gas, electricity, water)",
+          "Bank statements",
+          "Mortgage statement",
+          "Official letters from government departments"
+        ],
+        "date_requirement": "Documents should be dated within the last 3 months",
+        "note": "Both documents must show your current address"
+      },
+      "important_notes": [
+        "You don't legally need proof of address or ID to register with a GP, but providing them speeds up the process",
+        "If you are homeless or have no fixed address, you can still register - speak to reception",
+        "Non-UK residents may need to provide proof of immigration status"
+      ]
+    },
+    "how_to_register": {
+      "in_person": {
+        "method": "Visit surgery reception",
+        "bring": [
+          "1 proof of ID",
+          "2 proofs of address",
+          "NHS medical card (if you have one)",
+          "Details of previous GP (if known)"
+        ],
+        "process": "Reception will give you registration forms to complete"
+      },
+      "online": {
+        "method": "Check if online registration is available",
+        "contact": "Call reception on 020 8554 1371 to ask about online registration options",
+        "note": "You may still need to provide ID and address documents"
+      },
+      "via_nhs_app": {
+        "method": "NHS App registration service",
+        "process": "Some surgeries allow registration through the NHS App - check with reception"
+      }
+    },
+    "registration_process": {
+      "step1": "Gather required documents (1 ID + 2 proofs of address)",
+      "step2": "Visit reception or contact surgery to start registration",
+      "step3": "Complete registration forms (GMS1 form)",
+      "step4": "Submit documents for verification",
+      "step5": "Wait for registration confirmation (usually 2-3 working days)",
+      "step6": "Receive confirmation by SMS, email, or letter",
+      "step7": "Your medical records will be transferred from your previous GP (takes 4-8 weeks)"
+    },
+    "processing_time": "Usually 2-3 working days for registration to be confirmed",
+    "what_happens_next": [
+      "You'll receive confirmation that you're registered",
+      "You may be invited for a new patient health check (optional)",
+      "You can request online access to book appointments and order prescriptions",
+      "Your medical records will be transferred from your previous GP (this can take 4-8 weeks)"
+    ],
+    "new_patient_health_check": {
+      "description": "Optional health check for new patients",
+      "includes": "Basic health assessment, blood pressure, lifestyle discussion",
+      "booking": "You'll be offered this when you register - it's optional but recommended"
+    }
+  },
+  "parking": {
+    "paid_street_parking": {
+      "available": true,
+      "location": "On the side of the road near the surgery",
+      "type": "Paid parking bays",
+      "payment": "Pay and display or via parking app",
+      "note": "Check parking signs for rates and time restrictions"
+    },
+    "doctors_parking": {
+      "location": "Unpaid parking spaces directly in front of the surgery entrance",
+      "restriction": "RESERVED FOR DOCTORS ONLY - Do not park here",
+      "enforcement": "These spaces are strictly for surgery doctors and staff",
+      "important": "Patients should NOT use these spaces"
+    },
+    "parking_advice": {
+      "recommendation": "Use the paid parking bays on the side of the road",
+      "arrive_early": "Consider arriving a few minutes early to find parking",
+      "alternative": "Consider using public transport if parking is difficult"
+    },
+    "disabled_parking": {
+      "note": "Check with reception if disabled parking spaces are available",
+      "blue_badge": "Blue badge holders should follow local parking regulations"
+    },
+    "public_transport": {
+      "recommendation": "Public transport may be more convenient",
+      "advice": "Contact reception for details about nearby bus stops or stations"
+    }
+  },
+  "contact_and_complaints": {
+    "general_enquiries": {
+      "phone": "020 8554 1371",
+      "email": "nelondonicb.stclementssurgery@nhs.net",
+      "hours": "Monday-Friday: 9:00 AM - 6:30 PM (Phone lines for appointments open at 8:00 AM)"
+    },
+    "prescription_queries": {
+      "email": "nelondonicb.stclementssurgery@nhs.net",
+      "subject_line": "Include your name and DOB in subject",
+      "phone": "020 8554 1371"
+    },
+    "test_results": {
+      "phone": "020 8554 1371",
+      "when_to_call": "Usually available 2-3 working days after test",
+      "online": "View via NHS App if you have online access"
+    },
+    "practice_manager": {
+      "contact": "Call 020 8554 1371 and ask to speak to practice manager",
+      "email": "nelondonicb.stclementssurgery@nhs.net"
+    },
+    "complaints": {
+      "how_to_complain": [
+        "Speak to reception staff or practice manager",
+        "Call 020 8554 1371",
+        "Write to the practice manager",
+        "Email: nelondonicb.stclementssurgery@nhs.net"
+      ],
+      "process": "The surgery aims to acknowledge complaints within 3 working days",
+      "further_escalation": "If unhappy with response, contact NHS England"
+    }
+  },
+  "online_services": {
+    "nhs_app": {
+      "features": [
+        "Book and cancel appointments",
+        "Order repeat prescriptions",
+        "View medical records",
+        "View test results",
+        "Update contact details"
+      ],
+      "how_to_register": "Download NHS App from App Store/Google Play and verify identity"
+    },
+    "surgery_website": {
+      "url": "www.examplesurgery.nhs.uk",
+      "features": [
+        "Online appointment booking",
+        "Prescription ordering",
+        "Access medical records",
+        "Online consultations"
+      ],
+      "registration": "Ask reception for online access credentials"
+    }
+  },
+  "faqs": [
+    {
+      "question": "What time should I call to book a same-day appointment?",
+      "answer": "Phone lines open at 8:00 AM for same-day appointments. Call 020 8554 1371 as early as possible - most same-day appointments are fully booked by 10:00-11:00 AM. If your issue is not urgent, you can book a routine appointment up to 2 weeks in advance anytime during opening hours."
+    },
+    {
+      "question": "What happens on Thursdays?",
+      "answer": "On Thursdays, clinical services (appointments with doctors and nurses) finish at 12:30 PM. However, administrative work continues until 6:30 PM, so you can still call with queries, order prescriptions, or book future appointments in the afternoon."
+    },
+    {
+      "question": "How do I order repeat prescriptions?",
+      "answer": "You have 4 options: (1) Email nelondonicb.stclementssurgery@nhs.net with your name and DOB in the subject line, (2) Use the NHS App, (3) Write it down with your name and DOB and drop it at reception, or (4) Ask your pharmacy to email the surgery. Allow 48 hours for processing."
+    },
+    {
+      "question": "What do I do if I need medical help outside opening hours?",
+      "answer": "For urgent medical help when the surgery is closed, call NHS 111. They will assess your needs and direct you to the right service. For life-threatening emergencies, always call 999 or go to A&E."
+    },
+    {
+      "question": "What happens if I miss an appointment?",
+      "answer": "Missing an appointment without cancelling is called a DNA (Did Not Attend). If you have 2 DNAs, you will be removed from the surgery patient list. Please cancel appointments at least 24 hours in advance by calling 020 8554 1371. Wasting appointments is taken very seriously as it prevents other patients from being seen."
+    },
+    {
+      "question": "Where can I park?",
+      "answer": "There is paid parking on the side of the road near the surgery. The unpaid parking spaces directly in front of the surgery are RESERVED FOR DOCTORS ONLY - please do not park there. Consider arriving a few minutes early to find parking or use public transport."
+    },
+    {
+      "question": "Do you do travel vaccinations?",
+      "answer": "Yes, we provide travel vaccinations. Different vaccines are needed depending on your destination and duration of travel. Call reception on 020 8554 1371 to discuss your travel plans. Book at least 6-8 weeks before travel if possible. Some vaccines are free on the NHS (like typhoid, polio), while others may incur private charges (like yellow fever, rabies)."
+    },
+    {
+      "question": "How much does minor surgery cost?",
+      "answer": "Minor surgery procedures (such as cyst removal, skin tag removal, or ingrown toenail treatment) have a minimum charge of £100. The cost may be higher depending on the complexity of the procedure. Speak to your GP first to discuss your concern and they will assess if minor surgery is needed and inform you of the costs."
+    },
+    {
+      "question": "What documents do I need to register as a new patient?",
+      "answer": "You need 1 proof of ID (like a passport or driving license) and 2 proofs of address (such as council tax bill, utility bills, bank statements, or rental agreement). Documents should be dated within the last 3 months. Bring these to reception to complete your registration."
+    },
+    {
+      "question": "Can I book appointments through the NHS App?",
+      "answer": "Yes, you can book advance appointments (up to 2 weeks ahead) through the NHS App. However, for same-day urgent appointments, you must call 020 8554 1371 at 8:00 AM. You'll need to set up NHS App access first - ask reception for help with this."
+    },
+    {
+      "question": "Can I see a pharmacist or physiotherapist at the surgery?",
+      "answer": "Yes, we have pharmacist consultations for medication reviews and advice, and physiotherapist consultations for musculoskeletal problems. Pharmacist appointments can be booked directly. Physiotherapy and podiatry usually require a GP referral first - discuss with your GP."
+    },
+    {
+      "question": "How long does it take to get repeat prescriptions?",
+      "answer": "Repeat prescriptions take 48 hours (2 working days) to process. Please allow this time before collecting from your pharmacy or surgery reception. Make sure to order before you run out of medication."
+    }
+  ],
+  "metadata": {
+    "last_updated": "2025-01-15",
+    "version": "1.0",
+    "data_source": "Example NHS Surgery Practice",
+    "contact_for_updates": "manager@examplesurgery.nhs.uk"
+  }
+}
